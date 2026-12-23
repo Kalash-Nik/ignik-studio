@@ -1,0 +1,39 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>IGNIK STUDIO — разработка сайтов в Иркутске</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080808;color:#fafafa;font:16px Arial,sans-serif}main{width:89%;margin:auto;max-width:1600px}header,nav,footer,.bar,summary,.logo{display:flex;align-items:center;justify-content:space-between}header{height:92px;border-bottom:1px solid #333}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}nav{gap:36px;font-size:15px}a:hover{opacity:.68}.logo{gap:12px;font-weight:bold;letter-spacing:-.7px}.mark{width:33px;height:29px;transform:skew(-22deg);background:repeating-linear-gradient(90deg,white 0 8px,transparent 8px 12px)}.pill{display:inline-flex;align-items:center;gap:26px;padding:15px 23px;border:1px solid #666;border-radius:40px;font-size:15px}.white{background:white;color:black;border:none;font-weight:bold;padding:19px 27px}.hero{position:relative;display:flex;align-items:center;min-height:clamp(580px,72vh,910px);padding:6vw 0}.copy{position:relative;z-index:1;pointer-events:none}.copy a{pointer-events:auto}small,.bar,footer{font:12px monospace;text-transform:uppercase;letter-spacing:1px;color:#bbb}small:before{content:'';display:inline-block;background:white;width:7px;height:7px;border-radius:50%;margin-right:12px;vertical-align:2px}h1{font-size:min(11.25vw,204px);letter-spacing:-.081em;line-height:.84;margin:32px 0 28px -.055em}p{color:#bbb;line-height:1.45;font-size:clamp(18px,1.55vw,26px);max-width:23em;margin:0 0 32px}canvas{position:absolute;width:58%;right:-4%;top:50%;transform:translateY(-50%)}.bar{border-bottom:1px solid #333;padding:15px 0 25px}.bar button{background:none;border:none;padding:8px}.block{padding:80px 0}h2{font-size:clamp(40px,6vw,104px);letter-spacing:-.065em;margin:0 0 40px}details,footer{border-top:1px solid #393939}summary{cursor:pointer;padding:28px 0;font-size:clamp(20px,2.4vw,48px);letter-spacing:-.04em}summary span{margin-left:auto;font-size:.72em;letter-spacing:0}summary:after{content:'+';margin-left:5vw}details[open] summary:after{content:'−'}details p{max-width:620px;font-size:18px}form{max-width:720px}select,textarea{display:block;width:100%;margin:12px 0 25px;padding:18px;background:#171717;color:white;border:1px solid #555;font:inherit;border-radius:10px}footer{padding:32px 0}output{display:block;white-space:pre-wrap;margin:20px 0;overflow-wrap:anywhere}
+@media(max-width:760px){nav{display:none}header{height:76px}.logo{font-size:14px;gap:8px}.mark{width:21px;height:21px}header .pill{font-size:13px;padding:11px;gap:6px}.hero{display:block;padding:48px 0 0}h1{font-size:23vw;margin:22px 0}canvas{position:relative;transform:none;width:100%;right:auto}small,.bar,footer{font-size:10px}.block{padding:48px 0}summary{font-size:18px}summary span{font-size:14px}p{font-size:17px}}
+</style>
+<main id="top"><header><a class="logo" href="#top"><i class="mark"></i>IGNIK STUDIO</a><nav><a href="#services">Услуги и цены</a><a href="#steps">Как работаем</a></nav><a class="pill" href="#brief">Обсудить проект <b>↗</b></a></header>
+<section class="hero"><div class="copy"><small>Веб-студия · Иркутск</small><h1>IGNIK<br>STUDIO</h1><p>Проектируем и разрабатываем сайты для бизнеса. Поддерживаем после запуска.</p><a class="pill white" href="#services">Услуги и цены <b>↓</b></a></div><canvas width="960" height="960" aria-hidden="true"></canvas></section>
+<div class="bar"><a href="#services">↓ &nbsp; Листайте вниз</a><button id="pause" aria-label="Управление анимацией"></button></div>
+<section class="block" id="services"><h2>Услуги и цены</h2></section>
+<section class="block" id="steps"><h2>Как работаем</h2>
+<details open><summary>01　Знакомство</summary><p>Обсуждаем задачу и аудиторию. До начала работы согласуем состав страниц, сроки и стоимость.</p></details>
+<details><summary>02　Дизайн и разработка</summary><p>Показываем первый экран, согласуем стиль и собираем страницы. Проверяем, как сайт выглядит на телефоне и компьютере.</p></details>
+<details><summary>03　Запуск и поддержка</summary><p>Подключаем домен, передаём доступы и сохраняем исходники в GitHub. По договорённости обновляем цены, фотографии и разделы.</p></details></section>
+<section class="block" id="brief"><h2>Обсудить проект</h2><p>Подготовьте описание проекта и скопируйте его для переписки со студией.</p><form><label>Что вам нужно?<select></select></label><label>Задача проекта<textarea rows="4" required placeholder="Например, у нас кофейня. Хотим показать меню и добавить схему проезда."></textarea></label><button class="pill white">Скопировать заявку ↗</button><output></output></form></section>
+<footer>© IGNIK STUDIO 2026<a href="#top">Наверх ↑</a></footer></main>
+<script>
+const $=s=>document.querySelector(s)
+for(let [name,price,desc] of [
+['Сайт-визитка','4 990 ₽','Одна компактная страница с описанием услуг, примерами работ и контактами.'],
+['Лендинг','9 990 ₽','Страница для одного продукта или услуги с примерами, ответами на вопросы и переходом в мессенджер.'],
+['Многостраничный сайт','14 990 ₽','Отдельные страницы для направлений бизнеса, проектов, информации о компании и контактов.'],
+['Поддержка','1 490 ₽/мес.','Обновляем тексты, цены и фотографии. Объём ежемесячных работ согласуем заранее.']]){
+$('#services').insertAdjacentHTML('beforeend','<details><summary>'+name+'<span>от '+price+'</span></summary><p>'+desc+'</p><a class="pill" href="#brief">Выбрать ↗</a><br><br></details>')
+$('select').add(new Option(name,name));$('#services details:last-child a').onclick=()=>$('select').value=name}
+$('form').onsubmit=async e=>{e.preventDefault();let msg='Здравствуйте, IGNIK STUDIO! Интересует услуга «'+$('select').value+'». '+$('textarea').value;try{await navigator.clipboard.writeText(msg);$('output').textContent='Заявка скопирована. Вставьте её в чат со студией.'}catch{$('output').textContent='Скопируйте текст вручную:\n'+msg}}
+const c=$('canvas').getContext('2d'),{sin,cos,PI}=Math,pts=[]
+function knot(t){return [sin(t)+2*sin(2*t),cos(t)-2*cos(2*t),-sin(3*t)]}
+for(let i=0;i<520;i++){
+let t=i*2*PI/520,[x,y,z]=knot(t),[a,b,d]=knot(t+.001).map((v,j)=>v-[x,y,z][j]),l=Math.hypot(a,b),m=Math.hypot(l,d)
+for(let j=0;j<110;j++){let u=j*2*PI/110,h=cos(u)*.72,k=sin(u)*.72
+pts.push([x+(b*h+a*d*k/m)/l,y+(-a*h+b*d*k/m)/l,z-l*k/m])}}
+let playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,angle=.32,last=0
+function draw(now){if(now-last>48||!last){last=now;angle+=playing?.003:0;c.clearRect(0,0,960,960)
+let f=cos(angle),g=sin(angle)
+for(let [x,y,z] of pts){let q=y*.94-z*.342,w=y*.342+z*.94,s=2.1+.53*w;c.fillStyle='#fff';c.globalAlpha=.38+.16*w;c.fillRect(480+125*(x*f-q*g),457+125*(q*f+x*g),s,s)}}
+if(playing)requestAnimationFrame(draw)}
+function label(){$('#pause').textContent=playing?'Ⅱ  Пауза':'▷  Анимация'}
+$('#pause').onclick=()=>{playing=!playing;label();if(playing)requestAnimationFrame(draw)};label();draw(0)
+</script></html>
